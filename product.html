@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - FashionHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">FashionHub</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="product-detail">
+                <div class="product-detail-image">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&h=500&q=80" alt="Stylish Watch">
+                    </div>
+                </div>
+                <div class="product-detail-info">
+                    <h2>Stylish Watch</h2>
+                    <p class="price">₹2,999</p>
+                    <p class="description">
+                        This stylish watch combines elegance with functionality. Featuring a premium design with a durable stainless steel band 
+                        and scratch-resistant crystal face. Perfect for both casual and formal occasions.
+                    </p>
+                    <p class="description">
+                        Material: Stainless Steel<br>
+                        Water Resistance: 50 meters<br>
+                        Warranty: 2 years<br>
+                        Movement: Quartz
+                    </p>
+                    
+                    <div class="quantity-selector">
+                        <label for="quantity">Quantity:</label>
+                        <select id="quantity" name="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    
+                    <button class="btn" onclick="alert('Added to cart!')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Made by Anshita Chauhan</p>
+            <p>All rights reserved &copy; 2025</p>
+        </div>
+    </footer>
+</body>
+</html>
